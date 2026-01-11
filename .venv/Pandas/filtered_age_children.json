@@ -1,0 +1,24 @@
+{"PassengerId":8,"Survived":0,"Pclass":3,"Name":"Palsson, Master. Gosta Leonard","Sex":"male","Age":2.0,"SibSp":3,"Parch":1,"Ticket":"349909","Fare":21.075,"Cabin":null,"Embarked":"S"}
+{"PassengerId":17,"Survived":0,"Pclass":3,"Name":"Rice, Master. Eugene","Sex":"male","Age":2.0,"SibSp":4,"Parch":1,"Ticket":"382652","Fare":29.125,"Cabin":null,"Embarked":"Q"}
+{"PassengerId":79,"Survived":1,"Pclass":2,"Name":"Caldwell, Master. Alden Gates","Sex":"male","Age":0.83,"SibSp":0,"Parch":2,"Ticket":"248738","Fare":29.0,"Cabin":null,"Embarked":"S"}
+{"PassengerId":120,"Survived":0,"Pclass":3,"Name":"Andersson, Miss. Ellis Anna Maria","Sex":"female","Age":2.0,"SibSp":4,"Parch":2,"Ticket":"347082","Fare":31.275,"Cabin":null,"Embarked":"S"}
+{"PassengerId":165,"Survived":0,"Pclass":3,"Name":"Panula, Master. Eino Viljami","Sex":"male","Age":1.0,"SibSp":4,"Parch":1,"Ticket":"3101295","Fare":39.6875,"Cabin":null,"Embarked":"S"}
+{"PassengerId":173,"Survived":1,"Pclass":3,"Name":"Johnson, Miss. Eleanor Ileen","Sex":"female","Age":1.0,"SibSp":1,"Parch":1,"Ticket":"347742","Fare":11.1333,"Cabin":null,"Embarked":"S"}
+{"PassengerId":184,"Survived":1,"Pclass":2,"Name":"Becker, Master. Richard F","Sex":"male","Age":1.0,"SibSp":2,"Parch":1,"Ticket":"230136","Fare":39.0,"Cabin":"F4","Embarked":"S"}
+{"PassengerId":206,"Survived":0,"Pclass":3,"Name":"Strom, Miss. Telma Matilda","Sex":"female","Age":2.0,"SibSp":0,"Parch":1,"Ticket":"347054","Fare":10.4625,"Cabin":"G6","Embarked":"S"}
+{"PassengerId":298,"Survived":0,"Pclass":1,"Name":"Allison, Miss. Helen Loraine","Sex":"female","Age":2.0,"SibSp":1,"Parch":2,"Ticket":"113781","Fare":151.55,"Cabin":"C22 C26","Embarked":"S"}
+{"PassengerId":306,"Survived":1,"Pclass":1,"Name":"Allison, Master. Hudson Trevor","Sex":"male","Age":0.92,"SibSp":1,"Parch":2,"Ticket":"113781","Fare":151.55,"Cabin":"C22 C26","Embarked":"S"}
+{"PassengerId":341,"Survived":1,"Pclass":2,"Name":"Navratil, Master. Edmond Roger","Sex":"male","Age":2.0,"SibSp":1,"Parch":1,"Ticket":"230080","Fare":26.0,"Cabin":"F2","Embarked":"S"}
+{"PassengerId":382,"Survived":1,"Pclass":3,"Name":"Nakid, Miss. Maria (\"Mary\")","Sex":"female","Age":1.0,"SibSp":0,"Parch":2,"Ticket":"2653","Fare":15.7417,"Cabin":null,"Embarked":"C"}
+{"PassengerId":387,"Survived":0,"Pclass":3,"Name":"Goodwin, Master. Sidney Leonard","Sex":"male","Age":1.0,"SibSp":5,"Parch":2,"Ticket":"CA 2144","Fare":46.9,"Cabin":null,"Embarked":"S"}
+{"PassengerId":470,"Survived":1,"Pclass":3,"Name":"Baclini, Miss. Helene Barbara","Sex":"female","Age":0.75,"SibSp":2,"Parch":1,"Ticket":"2666","Fare":19.2583,"Cabin":null,"Embarked":"C"}
+{"PassengerId":480,"Survived":1,"Pclass":3,"Name":"Hirvonen, Miss. Hildur E","Sex":"female","Age":2.0,"SibSp":0,"Parch":1,"Ticket":"3101298","Fare":12.2875,"Cabin":null,"Embarked":"S"}
+{"PassengerId":531,"Survived":1,"Pclass":2,"Name":"Quick, Miss. Phyllis May","Sex":"female","Age":2.0,"SibSp":1,"Parch":1,"Ticket":"26360","Fare":26.0,"Cabin":null,"Embarked":"S"}
+{"PassengerId":643,"Survived":0,"Pclass":3,"Name":"Skoog, Miss. Margit Elizabeth","Sex":"female","Age":2.0,"SibSp":3,"Parch":2,"Ticket":"347088","Fare":27.9,"Cabin":null,"Embarked":"S"}
+{"PassengerId":645,"Survived":1,"Pclass":3,"Name":"Baclini, Miss. Eugenie","Sex":"female","Age":0.75,"SibSp":2,"Parch":1,"Ticket":"2666","Fare":19.2583,"Cabin":null,"Embarked":"C"}
+{"PassengerId":756,"Survived":1,"Pclass":2,"Name":"Hamalainen, Master. Viljo","Sex":"male","Age":0.67,"SibSp":1,"Parch":1,"Ticket":"250649","Fare":14.5,"Cabin":null,"Embarked":"S"}
+{"PassengerId":789,"Survived":1,"Pclass":3,"Name":"Dean, Master. Bertram Vere","Sex":"male","Age":1.0,"SibSp":1,"Parch":2,"Ticket":"C.A. 2315","Fare":20.575,"Cabin":null,"Embarked":"S"}
+{"PassengerId":804,"Survived":1,"Pclass":3,"Name":"Thomas, Master. Assad Alexander","Sex":"male","Age":0.42,"SibSp":0,"Parch":1,"Ticket":"2625","Fare":8.5167,"Cabin":null,"Embarked":"C"}
+{"PassengerId":825,"Survived":0,"Pclass":3,"Name":"Panula, Master. Urho Abraham","Sex":"male","Age":2.0,"SibSp":4,"Parch":1,"Ticket":"3101295","Fare":39.6875,"Cabin":null,"Embarked":"S"}
+{"PassengerId":828,"Survived":1,"Pclass":2,"Name":"Mallet, Master. Andre","Sex":"male","Age":1.0,"SibSp":0,"Parch":2,"Ticket":"S.C.\/PARIS 2079","Fare":37.0042,"Cabin":null,"Embarked":"C"}
+{"PassengerId":832,"Survived":1,"Pclass":2,"Name":"Richards, Master. George Sibley","Sex":"male","Age":0.83,"SibSp":1,"Parch":1,"Ticket":"29106","Fare":18.75,"Cabin":null,"Embarked":"S"}

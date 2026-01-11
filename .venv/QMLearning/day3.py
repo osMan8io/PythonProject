@@ -46,12 +46,11 @@ def get_voice_input(prompt, valid_options=None):
 
             attempts += 1
             if attempts < max_attempts:
-                speak("Please try again.")
+                speak("I'm listening to your voice")
     return None
 
 # price calculation
 def calculate_price(coffe, size, addons):
-    price = 0.0
 
     price = prices[menu.index(coffe)]
 
@@ -122,7 +121,7 @@ def voice_order():
 menu = ["espresso", "cappuccino", "latte", "americano"] # list
 prices = (3.0, 4.5, 5.0, 3.5) # tuple
 availableSizes = ["small", "medium", "large"] # list
-add_ons = ["milk", "sugar", "both", "none"]
+add_ons = ["milk", "sugar", "both", "nope"]
 
 # order setting
 orders = [] # list
